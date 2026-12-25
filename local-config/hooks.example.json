@@ -1,0 +1,18 @@
+{
+  "auto-compact-context": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 <ANDROID_AGENTS_DIR>/skills/usage-improvement/scripts/compact_context_hook.py",
+        "timeout": 10
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python3 <ANDROID_AGENTS_DIR>/skills/usage-improvement/scripts/compact_context_hook.py",
+        "timeout": 10
+      }
+    ]
+  }
+}
